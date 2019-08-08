@@ -12,7 +12,8 @@ The DVUploader does need to be installed and, as a command-line tool, may not be
 
 The DVUploader is a Java application packaged as a single jar file. For the current version (v1.0.4):
 
-Step 1: Install Java (if needed)  (DVUploader requires version 8 or greater - download for most operating systems is available from https://java.com/en/download/).
+Step 1: Install Java (if needed)  DVUploader requires version 8 or greater - download for most operating systems is available from https://java.com/en/download/. Mac users may need to download a Java JDK from, e.g. https://adoptopenjdk.net/ or https://www.oracle.com/technetwork/java/javase/downloads/index.html instead. (See https://anas.pk/2015/09/02/solution-no-java-runtime-present-mac-yosemite/ for a discussion of the Mac issue some users are seeing.) You may wish to ask your local IT support organization about which Java download they recommend.
+
 Any warning about Java not being able to run in the user's browser (MS Edge is one where this warning is shown) can be ignored as the DVUploader does not run in the browser. 
 Step 2: Download the [DVUploader-v1.0.4.jar](https://github.com/IQSS/dataverse-uploader/releases/download/v1.0.4/DVUploader-v1.0.4.jar) file to a directory on your computer. 
 

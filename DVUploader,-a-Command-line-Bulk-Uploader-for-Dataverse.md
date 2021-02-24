@@ -107,6 +107,9 @@ Yes, using the -recurse flag described above. Now that Dataverse supports folder
 java … testdir testdir/subdir1 testdir/subdir2
 Note that this uploads files without path information and if there are files with the same name or content in these directories, Dataverse may fail to upload them or may modify their names (e.g. file_1.txt). (The DVUploader will do the same thing as if you had uploaded all files via the Dataverse web application.)
 
+### Can I run more than one copy to upload to the same Dataset?
+No! DVUploader reads the current list of files in a dataset at the start and then makes its decisions about whether a local file needs to be uploaded using that. If another instance, or someone using the Dataverse software directly uploads a file, the DVUploader won't know and would try to upload the same file (failing and currently retrying several times). (Also, the DVUploader already uploads in parallel, so there isn't a big performance reason to run multiple copies. The parallelism could be increased if there is evidence that it would help. - Add an issue if you think this is a problem for you.)
+
 ### Java cannot find the DVUploader / Can I put the jar file in one place and not move it to upload different directories?
 Yes. The examples shown use Windows-style paths. The DVUploader is a standard Java application so, as long as you configure your classpath and use paths in identifying directories to upload, you can put the DVUploader jar where you like and run it from any directory. In the command-line examples given above, you can change the -jar DVUploader-v1.0.9.jar to -jar <path>/DVUploader-v1.0.9.jar for Unix. 
 

@@ -96,6 +96,8 @@ The full set of available command-line arguments are shown in the example below.
 
 -trustall : - trusts any/all certificates. This is useful for working with test servers that have a self-signed certificate but should not generally be used with production servers.
 
+-singlefile : - By default DVUploader will use the /addFiles endpoint added to Dataverse in v5.6. This makes fewer calls to Dataverse, registering multiple direct uploaded files with Dataverse at once, thus minimizing the server load when uploading many files. This flag will revert to updating the dataset on Dataverse after every file upload. This is not recommended with many files.
+
 # Dataverse Requirements:
 
 DVUploader uses the native API of Dataverse and will work with  v4.8.4 through v5.14+. Until the file upload changes, this version of DVUploader should continue to work with newer Dataverse versions. In 4.9+ DVUploader uses the new lock API to more robustly wait for the lock during ingest to expire.

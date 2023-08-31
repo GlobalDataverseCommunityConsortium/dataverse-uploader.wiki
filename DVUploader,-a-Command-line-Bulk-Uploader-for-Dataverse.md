@@ -3,6 +3,7 @@ Dataverse supports file uploads through its web interface. However, that interfa
 
 The Dataverse community has a number of initiatives underway to support upload of larger files (greater than a few GB) and/or large numbers of files. Many of these involve configuring external storage and/or data transfer software. One, whose development was initially supported by TDL, is a relatively simple application (DVUploader) that can be downloaded by users. It uses the existing Dataverse application programming interface (API) to upload files from a specified directory into a specified Dataset. It can be a useful alternative to the web interface when:
 * there are hundreds or thousands of files to upload,
+* files reside in multiple subfolders and keeping these paths in Dataverse is desired,
 * when automatic verification of error-free and complete upload of files is desired,
 * when new files are being generated/added to a directory and Dataverse needs to be updated with just the new files,
 * uploading of files needs to be automated, e.g. added to an instrument or analysis script or program.

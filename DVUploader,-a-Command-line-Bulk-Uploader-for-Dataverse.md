@@ -102,6 +102,8 @@ The full set of available command-line arguments are shown in the example below.
 
 -singlefile : - By default DVUploader will use the /addFiles endpoint added to Dataverse in v5.6. This makes fewer calls to Dataverse, registering multiple direct uploaded files with Dataverse at once, thus minimizing the server load when uploading many files. This flag will revert to updating the dataset on Dataverse after every file upload. This is not recommended with many files.
 
+-skip=\<X\> : - Skip X files before trying to upload. This is potentially useful if you know that the first X files have been successfully uploaded. Using skip will avoid DVUploader checking to see if these files exist on the server (and trying to validate them by checksum if that is enabled) on these files before new uploads can begin.
+
 # Dataverse Requirements:
 
 DVUploader uses the native API of Dataverse and will work with  v4.8.4 through v5.14+. Until the file upload changes, this version of DVUploader should continue to work with newer Dataverse versions. In 4.9+ DVUploader uses the new lock API to more robustly wait for the lock during ingest to expire.

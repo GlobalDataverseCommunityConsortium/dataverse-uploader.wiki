@@ -110,7 +110,7 @@ The full set of available command-line arguments are shown in the example below.
 
 # Dataverse Requirements:
 
-DVUploader uses the native API of Dataverse and will work with  v4.8.4 through v5.14+. Until the file upload changes, this version of DVUploader should continue to work with newer Dataverse versions. In 4.9+ DVUploader uses the new lock API to more robustly wait for the lock during ingest to expire.
+DVUploader uses the native API of Dataverse and will work with v4.8.4 through v5.14+. Until the file upload changes, this version of DVUploader should continue to work with newer Dataverse versions. In 4.9+ DVUploader uses the new lock API to more robustly wait for the lock during ingest to expire.
 
 ## Frequently Asked Questions:
 
